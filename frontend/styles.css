@@ -1,0 +1,180 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+    color: #2c3e50;
+    text-align: center;
+    width: 100%; /* Make headings take full width */
+    margin-bottom: 20px;
+}
+
+.input-section, .output-section {
+    flex: 1; /* Distribute space equally */
+    min-width: 300px; /* Minimum width for responsiveness */
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fafafa;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="number"],
+textarea {
+    width: calc(100% - 20px); /* Adjust for padding */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+#addIndividualTask {
+    background-color: #27ae60;
+}
+
+#addIndividualTask:hover {
+    background-color: #229954;
+}
+
+#analyzeTasksButton {
+    background-color: #f39c12;
+    margin-right: 10px;
+}
+
+#analyzeTasksButton:hover {
+    background-color: #e67e22;
+}
+
+#sortingStrategy {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.task-card {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-left: 5px solid;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.task-card h3 {
+    margin-top: 0;
+    color: #34495e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-card .score {
+    font-size: 0.9em;
+    color: #7f8c8d;
+    background-color: #ecf0f1;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+.task-card p {
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.task-card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 10px;
+    color: #666;
+}
+
+.task-card li {
+    margin-bottom: 3px;
+}
+
+/* Priority visual indicators */
+.priority-high {
+    border-left-color: #e74c3c;
+}
+
+.priority-medium {
+    border-left-color: #f39c12;
+}
+
+.priority-low {
+    border-left-color: #2ecc71;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .input-section, .output-section {
+        min-width: unset;
+        width: 100%;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="date"],
+    .form-group input[type="number"],
+    textarea {
+        width: 100%;
+    }
+}
